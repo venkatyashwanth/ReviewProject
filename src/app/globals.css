@@ -4,6 +4,5 @@
     box-sizing: border-box;
 }
 .app-body{
-  background-color: red;
   min-height: 100vh;
 }
